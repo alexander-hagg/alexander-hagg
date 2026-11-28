@@ -30,6 +30,7 @@ My work focuses on **Evolutionary Computation**, **Quality Diversity (QD)**, and
 
 ### Open Source Highlights
 
+* **[openskizze](https://github.com/alexander-hagg/openskizze):** A prototype of the OpenSKIZZE software, still heavily under construction. Will be turned into QGIS plugin with sidecar in 2027.
 * **[sphenpy](https://github.com/alexander-hagg/sphenpy):** A Python library for Surrogate-assisted Phenotypic Niching. It bridges the gap between high-quality optimization and expensive scientific simulations.
 * **[v-elites](https://github.com/alexander-hagg/v-elites):** MATLAB implementation of Voronoi-Elites and prototype discovery methods for divergent thinking.
 * **[haneat-gecco2017](https://github.com/alexander-hagg/haneat-gecco2017):** Neuroevolution research into evolving parsimonious networks with mixed activation functions.
