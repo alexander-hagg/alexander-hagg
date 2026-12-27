@@ -6,7 +6,7 @@ My work focuses on **Evolutionary Computation**, **Quality Diversity (QD)**, and
 
 ### Tech Stack
 
-* **Languages:** Python (Primary), C++, MATLAB, Java, Shell.
+* **Languages:** Python (Primary), C++, GodotScript, MATLAB, Java, Shell, HTML/JS for interactive visualization.
 * **AI & ML:** Surrogate-assisted Multi-Solution Optimization (SPHEN), Gaussian Processes, Neuroevolution (NEAT/HyperNEAT), Quality Diversity (QD), Deep Generative Models (GANs, U-Nets), Agentic AI.
 * **Cheminformatics & Bio-AI:** Variant Effect Prediction, Molecular Conformer Prediction, Virtual Screening, Force Field Parameterization.
 * **Scientific Computing:** Computational Fluid Dynamics (CFD), Shape Optimization, Lattice-Boltzmann Methods.
